@@ -1,8 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Link } from "react-router-dom";
 import { useContact } from "../contexts/ContactContext.jsx";
-import { ArrowRight, MapPin, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
 
 /* ── Image paths ── */
 const SLIDES = [
@@ -250,18 +249,20 @@ export default function Hero() {
               <span className="absolute inset-0 bg-white/20 translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-300" />
             </button>
 
-            <Link
-              to="/campus"
+            <a
+              href="https://shreeolympiad.srpskanhra.com/register"
+              target="_blank"
+              rel="noreferrer"
               className="group rounded-2xl border border-white/30 bg-white/10 backdrop-blur-md px-8 py-4 font-semibold text-white transition-all hover:bg-white/20 hover:border-white/50 hover:scale-105"
             >
               <span className="flex items-center gap-2">
-                Explore Campus
-                <MapPin
+                Shree 2027
+                <ArrowUpRight
                   size={18}
-                  className="transition-transform group-hover:rotate-12"
+                  className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
                 />
               </span>
-            </Link>
+            </a>
           </motion.div>
 
           {/* Stats with modern cards */}

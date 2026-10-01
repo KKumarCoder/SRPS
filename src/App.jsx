@@ -57,6 +57,7 @@ import StaffActivityPage from "./pages/StaffActivityPage.jsx";
 import ExtraCurricularPage from "./pages/ExtraCurricularPage.jsx";
 import QuizPage from "./pages/Quiz.jsx";
 import SocialFloatingButtons from "./components/SocialFloatingButtons.jsx";
+import OlympiadRegistrationPopup from "./components/OlympiadRegistrationPopup.jsx";
 
 export function App() {
   return (
@@ -147,6 +148,7 @@ export function App() {
       </Routes>
       <Footer />
       <SocialFloatingButtons />
+      <OlympiadRegistrationPopup />
     </BrowserRouter>
   );
 }
